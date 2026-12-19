@@ -1,0 +1,101 @@
+{
+    "summary": {
+        "total_records": 12,
+        "threshold": 75.0,
+        "qualifying_records": 9,
+        "overall_mean": 82.04,
+        "overall_min": 62.0,
+        "overall_max": 94.0,
+        "by_branch": {
+            "AI & ML": {
+                "count": 3,
+                "mean": 88.17,
+                "min": 79.5,
+                "max": 94.0
+            },
+            "CSE": {
+                "count": 3,
+                "mean": 81.67,
+                "min": 71.5,
+                "max": 89.5
+            },
+            "Cybersecurity": {
+                "count": 3,
+                "mean": 83.0,
+                "min": 68.5,
+                "max": 92.5
+            },
+            "Data Science": {
+                "count": 3,
+                "mean": 75.33,
+                "min": 62.0,
+                "max": 86.0
+            }
+        }
+    },
+    "filtered_records": [
+        {
+            "ID": "S01",
+            "Name": "Krishna Bohare",
+            "Branch": "Cybersecurity",
+            "Score": 92.5,
+            "Status": "Pass"
+        },
+        {
+            "ID": "S02",
+            "Name": "Aarav Sharma",
+            "Branch": "CSE",
+            "Score": 84.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": "S03",
+            "Name": "Meenakshi Das",
+            "Branch": "CSE",
+            "Score": 89.5,
+            "Status": "Pass"
+        },
+        {
+            "ID": "S04",
+            "Name": "Anushka Saraf",
+            "Branch": "Data Science",
+            "Score": 78.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": "S06",
+            "Name": "Princy Kurrey",
+            "Branch": "AI & ML",
+            "Score": 91.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": "S07",
+            "Name": "V Miloni",
+            "Branch": "Data Science",
+            "Score": 86.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": "S09",
+            "Name": "Diya Gupta",
+            "Branch": "AI & ML",
+            "Score": 79.5,
+            "Status": "Pass"
+        },
+        {
+            "ID": "S10",
+            "Name": "Aditya Rao",
+            "Branch": "Cybersecurity",
+            "Score": 88.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": "S12",
+            "Name": "Siddharth Jain",
+            "Branch": "AI & ML",
+            "Score": 94.0,
+            "Status": "Pass"
+        }
+    ]
+}

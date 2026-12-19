@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<StudentReport threshold="75.0">
+  <Summary>
+    <TotalRecords>12</TotalRecords>
+    <QualifyingRecords>9</QualifyingRecords>
+    <OverallMean>82.04</OverallMean>
+    <OverallMin>62.0</OverallMin>
+    <OverallMax>94.0</OverallMax>
+  </Summary>
+  <FilteredRecords>
+    <Student id="S01">
+      <Name>Krishna Bohare</Name>
+      <Branch>Cybersecurity</Branch>
+      <Score>92.5</Score>
+      <Status>Pass</Status>
+    </Student>
+    <Student id="S02">
+      <Name>Aarav Sharma</Name>
+      <Branch>CSE</Branch>
+      <Score>84.0</Score>
+      <Status>Pass</Status>
+    </Student>
+    <Student id="S03">
+      <Name>Meenakshi Das</Name>
+      <Branch>CSE</Branch>
+      <Score>89.5</Score>
+      <Status>Pass</Status>
+    </Student>
+    <Student id="S04">
+      <Name>Anushka Saraf</Name>
+      <Branch>Data Science</Branch>
+      <Score>78.0</Score>
+      <Status>Pass</Status>
+    </Student>
+    <Student id="S06">
+      <Name>Princy Kurrey</Name>
+      <Branch>AI &amp; ML</Branch>
+      <Score>91.0</Score>
+      <Status>Pass</Status>
+    </Student>
+    <Student id="S07">
+      <Name>V Miloni</Name>
+      <Branch>Data Science</Branch>
+      <Score>86.0</Score>
+      <Status>Pass</Status>
+    </Student>
+    <Student id="S09">
+      <Name>Diya Gupta</Name>
+      <Branch>AI &amp; ML</Branch>
+      <Score>79.5</Score>
+      <Status>Pass</Status>
+    </Student>
+    <Student id="S10">
+      <Name>Aditya Rao</Name>
+      <Branch>Cybersecurity</Branch>
+      <Score>88.0</Score>
+      <Status>Pass</Status>
+    </Student>
+    <Student id="S12">
+      <Name>Siddharth Jain</Name>
+      <Branch>AI &amp; ML</Branch>
+      <Score>94.0</Score>
+      <Status>Pass</Status>
+    </Student>
+  </FilteredRecords>
+</StudentReport>

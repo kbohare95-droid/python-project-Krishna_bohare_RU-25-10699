@@ -1,0 +1,22 @@
+==========================================================
+              SERVER LOG ANALYSIS REPORT
+==========================================================
+Source File     : server.log
+Generated At    : 2026-12-19 07:49:00
+----------------------------------------------------------
+Total Lines     : 23
+Total Words     : 203 (alphabetic tokens: 153)
+Total Characters: 1516
+----------------------------------------------------------
+Severity Breakdown:
+  INFO    : 13
+  WARNING : 6
+  ERROR   : 4
+----------------------------------------------------------
+Top 5 Most Frequent Message Words:
+  1. server          -> 6 occurrence(s)
+  2. database        -> 5 occurrence(s)
+  3. user            -> 5 occurrence(s)
+  4. succeeded       -> 3 occurrence(s)
+  5. query           -> 3 occurrence(s)
+==========================================================
